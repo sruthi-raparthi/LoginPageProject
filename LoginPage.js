@@ -8,7 +8,7 @@ class LoginPage {
   }
 
   async goto() {
-    await this.page.goto('https://your-saas-product.com/login');
+    await this.page.goto('https://finvi.com/');
   }
 
   async login(username, password) {
