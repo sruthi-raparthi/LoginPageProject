@@ -1,0 +1,133 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#fl-main-content"
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - generic [ref=e8]:
+        - generic [ref=e9]:
+          - link "Finvi_logo" [ref=e12] [cursor=pointer]:
+            - /url: /
+            - img "Finvi_logo" [ref=e13] [cursor=pointer]
+          - navigation [ref=e16]:
+            - list [ref=e18]:
+              - listitem [ref=e19]:
+                - link "PRODUCTS " [ref=e20] [cursor=pointer]:
+                  - /url: "#!"
+                  - text: PRODUCTS
+                  - generic [ref=e21] [cursor=pointer]: 
+                - text: 
+              - listitem [ref=e22]:
+                - link "INDUSTRIES " [ref=e23] [cursor=pointer]:
+                  - /url: "#!"
+                  - text: INDUSTRIES
+                  - generic [ref=e24] [cursor=pointer]: 
+                - text: 
+              - listitem [ref=e25]:
+                - link "RESOURCES " [ref=e26] [cursor=pointer]:
+                  - /url: "#!"
+                  - text: RESOURCES
+                  - generic [ref=e27] [cursor=pointer]: 
+                - text: 
+              - listitem [ref=e28]:
+                - link "WHY FINVI " [ref=e29] [cursor=pointer]:
+                  - /url: "#!"
+                  - text: WHY FINVI
+                  - generic [ref=e30] [cursor=pointer]: 
+                - text: 
+            - text: 
+        - generic [ref=e31]:
+          - navigation "Menu" [ref=e35]:
+            - list [ref=e36]:
+              - listitem [ref=e37]:
+                - link "Support" [ref=e38] [cursor=pointer]:
+                  - /url: https://finvi.com/support/
+              - listitem [ref=e39]:
+                - link "Log In" [ref=e40] [cursor=pointer]:
+                  - /url: https://community.finvi.com/
+          - link "TALK TO A SPECIALIST" [ref=e42] [cursor=pointer]:
+            - /url: /contact-us/
+            - generic [ref=e43] [cursor=pointer]: TALK TO A SPECIALIST
+    - main [ref=e44]:
+      - generic [ref=e45]:
+        - generic [ref=e51]:
+          - heading "404" [level=1] [ref=e54]:
+            - generic [ref=e55]: "404"
+          - heading "PAGE NOT FOUND" [level=3] [ref=e61]:
+            - generic [ref=e62]: PAGE NOT FOUND
+        - generic [ref=e68]:
+          - heading "The page you are looking for does not exist. It may have been moved, or removed altogether. Perhaps you can return back to the site's homepage and see if you can find what you are looking for." [level=4] [ref=e71]:
+            - generic [ref=e72]: The page you are looking for does not exist. It may have been moved, or removed altogether. Perhaps you can return back to the site's homepage and see if you can find what you are looking for.
+          - link "Homepage " [ref=e76] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e77] [cursor=pointer]: Homepage
+            - generic [ref=e78] [cursor=pointer]: 
+            - text: 
+    - contentinfo [ref=e79]:
+      - generic [ref=e82]:
+        - generic [ref=e83]:
+          - img "finvi" [ref=e90]
+          - generic [ref=e92]:
+            - heading "Markets We Serve" [level=3] [ref=e95]:
+              - generic [ref=e96]: Markets We Serve
+            - navigation "Menu" [ref=e100]:
+              - list [ref=e101]:
+                - listitem [ref=e102]:
+                  - link "Healthcare" [ref=e103] [cursor=pointer]:
+                    - /url: https://finvi.com/revenue-cycle-management-software/
+                - listitem [ref=e104]:
+                  - link "Accounts Receivable" [ref=e105] [cursor=pointer]:
+                    - /url: https://finvi.com/debt-collection-software/
+          - generic [ref=e107]:
+            - heading "About Us" [level=3] [ref=e110]:
+              - generic [ref=e111]: About Us
+            - navigation "Menu" [ref=e115]:
+              - list [ref=e116]:
+                - listitem [ref=e117]:
+                  - link "Leadership" [ref=e118] [cursor=pointer]:
+                    - /url: https://finvi.com/about-us/leadership/
+                - listitem [ref=e119]:
+                  - link "Careers" [ref=e120] [cursor=pointer]:
+                    - /url: https://finvi.com/careers/
+                - listitem [ref=e121]:
+                  - link "Partners" [ref=e122] [cursor=pointer]:
+                    - /url: https://finvi.com/about-us/partners/
+                - listitem [ref=e123]:
+                  - link "About Us" [ref=e124] [cursor=pointer]:
+                    - /url: https://finvi.com/about-us/
+          - generic [ref=e126]:
+            - heading "Resources" [level=3] [ref=e129]:
+              - generic [ref=e130]: Resources
+            - navigation "Menu" [ref=e134]:
+              - list [ref=e135]:
+                - listitem [ref=e136]:
+                  - link "Contact Us" [ref=e137] [cursor=pointer]:
+                    - /url: https://finvi.com/contact-us/
+                - listitem [ref=e138]:
+                  - link "Support" [ref=e139] [cursor=pointer]:
+                    - /url: https://finvi.com/support/
+                - listitem [ref=e140]:
+                  - link "Request a Demo" [ref=e141] [cursor=pointer]:
+                    - /url: https://finvi.com/request-a-demo/
+          - paragraph [ref=e147]: Finvi is a premier provider of enterprise technologies that streamline and accelerate revenue recovery for clients across healthcare, accounts receivable management, and financial institutions. Finvi allows its client partners to generate more revenue at reduced cost and fulfill their business outcomes by effectively engaging those who pay.
+        - generic [ref=e150]:
+          - paragraph [ref=e154]:
+            - text: © Finvi. All right reserved.
+            - link "Privacy Policies" [ref=e155] [cursor=pointer]:
+              - /url: https://finvi.com/privacy-policies/
+            - text: "|"
+            - link "Terms of Use" [ref=e156] [cursor=pointer]:
+              - /url: https://finvi.com/terms-of-use/
+          - paragraph [ref=e160]: Version 2.0
+  - complementary "GDPR Cookie Banner" [ref=e161]:
+    - generic [ref=e163]:
+      - generic [ref=e164]:
+        - paragraph [ref=e165]: We are using cookies to give you the best experience on our website.
+        - paragraph [ref=e166]:
+          - text: You can find out more about which cookies we are using or switch them off in
+          - button "settings" [ref=e167] [cursor=pointer]
+          - text: .
+      - button "Accept" [ref=e169] [cursor=pointer]
+```
